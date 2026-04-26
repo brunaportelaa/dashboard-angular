@@ -1,0 +1,26 @@
+.state-panel {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skeleton {
+  background: #f1efe8;
+  border-radius: 4px;
+  animation: pulse 1.5s ease-in-out infinite;
+  height: 14px;
+}
+
+.sk-wide   { width: 60%; }
+.sk-medium { width: 80%; }
+.sk-narrow { width: 40%; }
+.sk-block  { height: 60px; width: 100%; margin-top: 4px; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

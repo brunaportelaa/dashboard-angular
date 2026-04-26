@@ -1,0 +1,31 @@
+.metric-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-label {
+  font-size: 10px;
+  color: #888780;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-size: 22px;
+  font-weight: 500;
+  color: #2c2c2a;
+  line-height: 1.2;
+}
+
+.metric-variation {
+  font-size: 11px;
+  margin: 0;
+}
+
+.metric-variation.positive { color: #3b6d11; }
+.metric-variation.negative { color: #854f0b; }
